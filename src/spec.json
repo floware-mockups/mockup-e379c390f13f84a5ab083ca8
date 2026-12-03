@@ -1,0 +1,324 @@
+{
+  "title": "Gestione delle pratiche di occupazione del suolo pubblico",
+  "description": "Percorso guidato per registrare le domande, verificare pareri e canoni e preparare le autorizzazioni, con dati di esempio inventati.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "domande-ricevute",
+      "title": "Domande ricevute",
+      "description": "Primo passo della procedura: registra le richieste e verifica i dati essenziali prima di avviare l’istruttoria.",
+      "metrics": [
+        {
+          "label": "Domande ricevute",
+          "value": "12"
+        },
+        {
+          "label": "Da verificare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo occupazione",
+        "Richiedente",
+        "Indirizzo",
+        "Data arrivo"
+      ],
+      "rows": [
+        [
+          "OSP-2025-041",
+          "Ponteggio",
+          "Lumo Restauri",
+          "Via delle Vele 8",
+          "03/06/2025"
+        ],
+        [
+          "OSP-2025-042",
+          "Dehors",
+          "Caffè Nubi",
+          "Piazza delle Lanterne 3",
+          "04/06/2025"
+        ],
+        [
+          "OSP-2025-043",
+          "Trasloco",
+          "Vela Trasporti",
+          "Vicolo dei Gelsi 2",
+          "04/06/2025"
+        ],
+        [
+          "OSP-2025-044",
+          "Ponteggio",
+          "Nido Cantieri",
+          "Via dei Tigli 15",
+          "05/06/2025"
+        ],
+        [
+          "OSP-2025-045",
+          "Dehors",
+          "Lume Bistrot",
+          "Corso delle Querce 21",
+          "05/06/2025"
+        ],
+        [
+          "OSP-2025-046",
+          "Trasloco",
+          "Raggio Logistica",
+          "Via del Porto 6",
+          "06/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo occupazione",
+        "Richiedente",
+        "Indirizzo",
+        "Data arrivo"
+      ]
+    },
+    {
+      "id": "verifica-documenti",
+      "title": "Verifica documenti",
+      "description": "Secondo passo: controlla superfici, periodo e planimetria. Le richieste incomplete vengono messe in integrazione.",
+      "metrics": [
+        {
+          "label": "In verifica",
+          "value": "5"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Metri quadri",
+        "Data inizio",
+        "Data fine",
+        "Planimetria",
+        "Stato documenti"
+      ],
+      "rows": [
+        [
+          "OSP-2025-037",
+          "18",
+          "10/06/2025",
+          "24/06/2025",
+          "Presente",
+          "Completi"
+        ],
+        [
+          "OSP-2025-038",
+          "9",
+          "11/06/2025",
+          "18/06/2025",
+          "Presente",
+          "Completi"
+        ],
+        [
+          "OSP-2025-039",
+          "24",
+          "12/06/2025",
+          "30/06/2025",
+          "Mancante",
+          "Da integrare"
+        ],
+        [
+          "OSP-2025-040",
+          "12",
+          "13/06/2025",
+          "16/06/2025",
+          "Presente",
+          "Completi"
+        ],
+        [
+          "OSP-2025-041",
+          "30",
+          "16/06/2025",
+          "30/06/2025",
+          "Presente",
+          "Completi"
+        ],
+        [
+          "OSP-2025-042",
+          "7",
+          "17/06/2025",
+          "17/07/2025",
+          "Mancante",
+          "Da integrare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Metri quadri",
+        "Data inizio",
+        "Data fine",
+        "Planimetria",
+        "Stato documenti"
+      ]
+    },
+    {
+      "id": "pareri-e-canoni",
+      "title": "Pareri e canoni",
+      "description": "Terzo passo: l’Ufficio Tecnico registra il parere ricevuto e calcola il canone; i Tributi verificano e confermano l’importo.",
+      "metrics": [
+        {
+          "label": "Pareri in attesa",
+          "value": "3"
+        },
+        {
+          "label": "Canoni da confermare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Stato pratica",
+        "Data invio parere",
+        "Esito parere",
+        "Canone proposto",
+        "Stato verifica Tributi"
+      ],
+      "rows": [
+        [
+          "OSP-2025-033",
+          "In attesa parere PL",
+          "02/06/2025",
+          "In attesa",
+          "€ 252,00",
+          "Non avviata"
+        ],
+        [
+          "OSP-2025-034",
+          "In verifica Tributi",
+          "02/06/2025",
+          "Favorevole",
+          "€ 126,00",
+          "Da confermare"
+        ],
+        [
+          "OSP-2025-035",
+          "In verifica Tributi",
+          "03/06/2025",
+          "Con prescrizioni",
+          "€ 168,00",
+          "Da confermare"
+        ],
+        [
+          "OSP-2025-036",
+          "In attesa parere PL",
+          "03/06/2025",
+          "In attesa",
+          "€ 90,00",
+          "Non avviata"
+        ],
+        [
+          "OSP-2025-037",
+          "In verifica Tributi",
+          "04/06/2025",
+          "Favorevole",
+          "€ 252,00",
+          "Confermato"
+        ],
+        [
+          "OSP-2025-038",
+          "In attesa parere PL",
+          "05/06/2025",
+          "In attesa",
+          "€ 84,00",
+          "Non avviata"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Stato pratica",
+        "Data invio parere",
+        "Esito parere",
+        "Canone proposto",
+        "Stato verifica Tributi"
+      ]
+    },
+    {
+      "id": "autorizzazioni",
+      "title": "Autorizzazioni",
+      "description": "Ultimo passo: individua le pratiche con canone confermato, prepara l’atto e registra l’esito della firma dirigenziale.",
+      "metrics": [
+        {
+          "label": "Pronte per la firma",
+          "value": "3"
+        },
+        {
+          "label": "Autorizzate",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Tipo occupazione",
+        "Canone confermato",
+        "Stato firma",
+        "Data autorizzazione"
+      ],
+      "rows": [
+        [
+          "OSP-2025-025",
+          "Lumo Restauri",
+          "Ponteggio",
+          "€ 315,00",
+          "Da firmare",
+          "—"
+        ],
+        [
+          "OSP-2025-026",
+          "Caffè Nubi",
+          "Dehors",
+          "€ 144,00",
+          "Da firmare",
+          "—"
+        ],
+        [
+          "OSP-2025-027",
+          "Vela Trasporti",
+          "Trasloco",
+          "€ 72,00",
+          "Da firmare",
+          "—"
+        ],
+        [
+          "OSP-2025-021",
+          "Nido Cantieri",
+          "Ponteggio",
+          "€ 270,00",
+          "Firmata",
+          "03/06/2025"
+        ],
+        [
+          "OSP-2025-022",
+          "Lume Bistrot",
+          "Dehors",
+          "€ 126,00",
+          "Firmata",
+          "04/06/2025"
+        ],
+        [
+          "OSP-2025-023",
+          "Raggio Logistica",
+          "Trasloco",
+          "€ 54,00",
+          "Firmata",
+          "05/06/2025"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Tipo occupazione",
+        "Canone confermato",
+        "Stato firma",
+        "Data autorizzazione"
+      ]
+    }
+  ],
+  "layout": "pratica"
+}
