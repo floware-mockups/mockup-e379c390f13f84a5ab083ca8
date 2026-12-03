@@ -320,5 +320,9 @@
       ]
     }
   ],
-  "layout": "pratica"
+  "layout": "pratica",
+  "colors": {
+    "title": "green"
+  },
+  "navigation": "side"
 }
